@@ -1,0 +1,131 @@
+# Environment & Secrets (NEVER PUSH THESE!)
+.env
+.env.local
+.env.*.local
+.env.prod
+secrets/
+credentials/
+
+# Python cache & builds
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+.project
+.pydevproject
+.settings/
+
+# Local Data & Vector Database (rebuild automatically)
+qdrant_storage/
+documents/
+uploads/
+*.db
+*.sqlite
+*.sqlite3
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit
+.streamlit/
+.streamlit_cache/
+*.streamlit.cache
+streamlit_cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+logs/
+tmp/
+
+# OS specific
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+ehthumbs.db
+Desktop.ini
+
+# Local version config
+.python-version
+pyenv.cfg
+
+# Testing
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+.pytest_cache/
+coverage.xml
+
+# Package managers
+pip-log.txt
+pip-delete-this-directory.txt
+poetry.lock
+Pipfile.lock
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Unit test / coverage
+htmlcov/
+
+# Docker (if added later)
+.dockerignore
+docker-compose.override.yml
+
+# Sphinx documentation
+docs/_build/
+
+# Misc
+*.bak
+*.swp
+.env.bak
+node_modules/
+npm-debug.log
+yarn-error.log
+
